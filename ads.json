@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "updated": "2026-08-12T12:00:00Z",
+  "normal": [
+    {
+      "id": "remote-n-1",
+      "title": "Ontdek Mindful Moments",
+      "text": "Een app die je helpt om dagelijks 5 minuten te mediteren. Gratis te proberen.",
+      "ctaLabel": "Bekijken",
+      "ctaUrl": "https://example.com/mindful",
+      "sponsorName": "Mindful Moments"
+    },
+    {
+      "id": "remote-n-2",
+      "title": "Beweeg mee met Flow",
+      "text": "Yoga voor beginners. 10 min per dag, vanuit huis.",
+      "ctaLabel": "Probeer gratis",
+      "ctaUrl": "https://example.com/flow",
+      "sponsorName": "Flow Yoga"
+    },
+    {
+      "id": "remote-n-3",
+      "title": "Lees meer dit jaar",
+      "text": "Onbeperkt luisterboeken en e-books. Perfect voor je dagelijkse leesgewoonte.",
+      "ctaLabel": "Probeer 14 dagen",
+      "ctaUrl": "https://example.com/storytel",
+      "sponsorName": "Storytel"
+    }
+  ],
+  "sponsored": [
+    {
+      "id": "remote-s-1",
+      "title": "Jouw reis, jouw journal",
+      "text": "Het Papieren Journal van Retryt. 66 dagen bijhouden, reflecteren en groeien. Speciaal ontworpen voor habit builders.",
+      "ctaLabel": "Bestel nu",
+      "ctaUrl": "https://example.com/retryt-journal",
+      "sponsorName": "Retryt Store",
+      "imageUrl": "https://images.unsplash.com/photo-1517842645767-c639042777db?w=400&q=80",
+      "categories": ["groei", "levensstijl"]
+    },
+    {
+      "id": "remote-s-2",
+      "title": "Eet bewust, leef bewust",
+      "text": "Verse ingrediënten en recepten aan huis. Koken wordt je nieuwe gewoonte.",
+      "ctaLabel": "Bekijk aanbod",
+      "ctaUrl": "https://example.com/hellofresh",
+      "sponsorName": "HelloFresh",
+      "imageUrl": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&q=80",
+      "categories": ["lichaam", "levensstijl"]
+    }
+  ]
+}

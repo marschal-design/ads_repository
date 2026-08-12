@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .ad-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-height: 100%;
+    padding: 16px;
+    background: #FAFAFA;
+    border-radius: 18px;
+    border: 0.5px solid #F0E6DD;
+  }
+  .ad-label {
+    font-size: 10px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #B8A99A;
+    background: #F0E6DD;
+    border-radius: 6px;
+    padding: 3px 8px;
+    margin-bottom: 12px;
+    align-self: flex-start;
+  }
+  .ad-content {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+    text-align: center;
+  }
+  .ad-headline {
+    font-size: 15px;
+    font-weight: 700;
+    color: #3D3530;
+  }
+  .ad-body {
+    font-size: 13px;
+    color: #8C7E72;
+    line-height: 1.4;
+  }
+  .ad-cta {
+    display: inline-block;
+    background: #FF8A65;
+    color: #FFFFFF;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 8px 20px;
+    border-radius: 12px;
+    text-decoration: none;
+    margin-top: 4px;
+  }
+  .ad-sponsor {
+    font-size: 10px;
+    color: #B8A99A;
+    margin-top: 8px;
+  }
+
+  /* Google AdSense responsive — vervang met echte code */
+  .adsense-placeholder {
+    width: 100%;
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #FFF9F5;
+    border-radius: 12px;
+    border: 1px dashed #E0D5C8;
+    color: #B8A99A;
+    font-size: 12px;
+  }
+</style>
+</head>
+<body>
+  <div class="ad-container">
+    <span class="ad-label">Advertentie</span>
+    <div class="ad-content">
+      <!-- Google AdSense code komt hier -->
+      <div class="adsense-placeholder">
+        Gesponsorde content
+      </div>
+      <p class="ad-sponsor">via Retryt Ads</p>
+    </div>
+  </div>
+</body>
+</html>
